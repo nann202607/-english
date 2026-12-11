@@ -1,6 +1,6 @@
 // 英语口语跟练 - Service Worker（离线缓存）
 // 发布更新时请递增版本号，强制旧缓存失效
-const CACHE='esw-v2';
+const CACHE='esw-v3';
 const ASSETS=['./','index.html','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));
